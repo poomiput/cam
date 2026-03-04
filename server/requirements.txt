@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+aiosqlite
+face_recognition
+numpy
+Pillow
+openpyxl
+python-multipart
+requests
